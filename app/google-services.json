@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "302735330018",
+    "project_id": "madproject-4d799",
+    "storage_bucket": "madproject-4d799.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:302735330018:android:4cc23caf63e582b91d6cbb",
+        "android_client_info": {
+          "package_name": "com.queueeasy.app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBIhFEbMB_5b7sul0XxxmoSlt4ajX2_iwU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

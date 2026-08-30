@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gcm_defaultSenderId" translatable="false">302735330018</string>
+    <string name="google_api_key" translatable="false">AIzaSyBIhFEbMB_5b7sul0XxxmoSlt4ajX2_iwU</string>
+    <string name="google_app_id" translatable="false">1:302735330018:android:4cc23caf63e582b91d6cbb</string>
+    <string name="google_crash_reporting_api_key" translatable="false">AIzaSyBIhFEbMB_5b7sul0XxxmoSlt4ajX2_iwU</string>
+    <string name="google_storage_bucket" translatable="false">madproject-4d799.firebasestorage.app</string>
+    <string name="project_id" translatable="false">madproject-4d799</string>
+</resources>

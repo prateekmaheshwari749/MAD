@@ -1,0 +1,260 @@
+Initialized native services in: C:\Users\prate\.gradle\native
+Initialized jansi services in: C:\Users\prate\.gradle\native
+To honour the JVM settings for this build a single-use Daemon process will be forked. For more on this, please refer to https://docs.gradle.org/9.3.0/userguide/gradle_daemon.html#sec:disabling_the_daemon in the Gradle documentation.
+Starting process 'Gradle build daemon'. Working directory: C:\Users\prate\.gradle\daemon\9.3.0 Command: C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot\bin\java.exe --add-opens=java.base/java.lang=ALL-UNNAMED --add-opens=java.base/java.lang.invoke=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.api=ALL-UNNAMED --add-exports=jdk.compiler/com.sun.tools.javac.util=ALL-UNNAMED --add-opens=java.base/java.util=ALL-UNNAMED --add-opens=java.prefs/java.util.prefs=ALL-UNNAMED --add-opens=java.base/java.nio.charset=ALL-UNNAMED --add-opens=java.base/java.net=ALL-UNNAMED --add-opens=java.base/java.util.concurrent=ALL-UNNAMED --add-opens=java.base/java.util.concurrent.atomic=ALL-UNNAMED --add-opens=java.xml/javax.xml.namespace=ALL-UNNAMED --add-opens=java.base/java.time=ALL-UNNAMED --enable-native-access=ALL-UNNAMED -Xmx2048m -Dfile.encoding=UTF-8 -Duser.country=US -Duser.language=en -Duser.variant -cp C:\Users\prate\.gradle\wrapper\dists\gradle-9.3.0-bin\79n14ral3mx1ozqr3csh2u872\gradle-9.3.0\lib\gradle-daemon-main-9.3.0.jar -javaagent:C:\Users\prate\.gradle\wrapper\dists\gradle-9.3.0-bin\79n14ral3mx1ozqr3csh2u872\gradle-9.3.0\lib\agents\gradle-instrumentation-agent-9.3.0.jar org.gradle.launcher.daemon.bootstrap.GradleDaemon 9.3.0
+Successfully started process 'Gradle build daemon'
+An attempt to start the daemon took 1.836 secs.
+The client will now receive all logging from the daemon (pid: 8864). The daemon log file: C:\Users\prate\.gradle\daemon\9.3.0\daemon-8864.out.log
+Daemon will be stopped at the end of the build 
+Using 8 worker leases.
+Operational build model parameters: {requiresToolingModels=false, parallelProjectExecution=false, configureOnDemand=false, configurationCache=false, configurationCacheParallelStore=false, configurationCacheParallelLoad=true, isolatedProjects=false, parallelProjectConfiguration=false, intermediateModelCache=false, parallelToolingApiActions=false, invalidateCoupledProjects=false, modelAsProjectDependency=false, resilientModelBuilding=false}
+Received JVM installation metadata from 'C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot': {JAVA_HOME=C:\Program Files\Eclipse Adoptium\jdk-25.0.1.8-hotspot, JAVA_VERSION=25.0.1, JAVA_VENDOR=Eclipse Adoptium, RUNTIME_NAME=OpenJDK Runtime Environment, RUNTIME_VERSION=25.0.1+8-LTS, VM_NAME=OpenJDK 64-Bit Server VM, VM_VERSION=25.0.1+8-LTS, VM_VENDOR=Eclipse Adoptium, OS_ARCH=amd64}
+Watching the file system is configured to be enabled if available
+Now considering [C:\Users\prate\Desktop\MAD] as hierarchies to watch
+File system watching is active
+Starting Build
+Settings evaluated using settings file 'C:\Users\prate\Desktop\MAD\settings.gradle.kts'.
+Projects loaded. Root project using build file 'C:\Users\prate\Desktop\MAD\build.gradle.kts'.
+Included projects: [root project 'QueueEasy', project ':app']
+
+> Configure project :
+Evaluating root project 'QueueEasy' using build file 'C:\Users\prate\Desktop\MAD\build.gradle.kts'.
+Resolved plugin [id: 'com.android.application', version: '8.5.0', apply: false]
+Resolved plugin [id: 'org.jetbrains.kotlin.android', version: '1.9.22', apply: false]
+Resolved plugin [id: 'com.google.gms.google-services', version: '4.4.1', apply: false]
+
+> Configure project :app
+Evaluating project ':app' using build file 'C:\Users\prate\Desktop\MAD\app\build.gradle.kts'.
+Resolved plugin [id: 'com.android.application']
+Resolved plugin [id: 'org.jetbrains.kotlin.android']
+Resolved plugin [id: 'com.google.gms.google-services']
+Using default execution profile
+Using Kotlin Gradle Plugin gradle82 variant
+All projects evaluated.
+Task path ':app:compileDebugKotlin' matched project ':app'
+Task name matched 'compileDebugKotlin'
+Selected primary task 'compileDebugKotlin' from project :app
+Tasks to be executed: [task ':app:checkKotlinGradlePluginConfigurationErrors', task ':app:preBuild', task ':app:preDebugBuild', task ':app:checkDebugAarMetadata', task ':app:generateDebugResValues', task ':app:processDebugGoogleServices', task ':app:mapDebugSourceSetPaths', task ':app:generateDebugResources', task ':app:mergeDebugResources', task ':app:packageDebugResources', task ':app:parseDebugLocalResources', task ':app:createDebugCompatibleScreenManifests', task ':app:extractDeepLinksDebug', task ':app:processDebugMainManifest', task ':app:processDebugManifest', task ':app:processDebugManifestForPackage', task ':app:processDebugResources', task ':app:compileDebugKotlin']
+Tasks that were excluded: []
+Resolve mutations for :app:checkKotlinGradlePluginConfigurationErrors (Thread[#83,Execution worker,5,main]) started.
+:app:checkKotlinGradlePluginConfigurationErrors (Thread[#83,Execution worker,5,main]) started.
+
+> Task :app:checkKotlinGradlePluginConfigurationErrors
+Caching disabled for task ':app:checkKotlinGradlePluginConfigurationErrors' because:
+  Build cache is disabled
+Task ':app:checkKotlinGradlePluginConfigurationErrors' is not up-to-date because:
+  Task has not declared any outputs despite executing actions.
+Resolve mutations for :app:preBuild (Thread[#83,Execution worker,5,main]) started.
+:app:preBuild (Thread[#83,Execution worker,5,main]) started.
+
+> Task :app:preBuild UP-TO-DATE
+Skipping task ':app:preBuild' as it has no actions.
+Resolve mutations for :app:preDebugBuild (Thread[#83,Execution worker,5,main]) started.
+:app:preDebugBuild (Thread[#83,Execution worker,5,main]) started.
+
+> Task :app:preDebugBuild UP-TO-DATE
+Skipping task ':app:preDebugBuild' as it has no actions.
+Resolve mutations for :app:checkDebugAarMetadata (Thread[#83,Execution worker,5,main]) started.
+:app:checkDebugAarMetadata (Thread[#83,Execution worker,5,main]) started.
+
+> Task :app:checkDebugAarMetadata UP-TO-DATE
+Caching disabled for task ':app:checkDebugAarMetadata' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:checkDebugAarMetadata' as it is up-to-date.
+Resolve mutations for :app:generateDebugResValues (Thread[#83,Execution worker,5,main]) started.
+:app:generateDebugResValues (Thread[#83,Execution worker,5,main]) started.
+
+> Task :app:generateDebugResValues UP-TO-DATE
+Caching disabled for task ':app:generateDebugResValues' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResValues' as it is up-to-date.
+Resolve mutations for :app:processDebugGoogleServices (Thread[#83,Execution worker,5,main]) started.
+:app:processDebugGoogleServices (Thread[#83,Execution worker,5,main]) started.
+
+> Task :app:processDebugGoogleServices UP-TO-DATE
+Caching disabled for task ':app:processDebugGoogleServices' because:
+  Build cache is disabled
+Skipping task ':app:processDebugGoogleServices' as it is up-to-date.
+Resolve mutations for :app:mapDebugSourceSetPaths (Thread[#83,Execution worker,5,main]) started.
+:app:mapDebugSourceSetPaths (Thread[#83,Execution worker,5,main]) started.
+
+> Task :app:mapDebugSourceSetPaths UP-TO-DATE
+Caching disabled for task ':app:mapDebugSourceSetPaths' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:mapDebugSourceSetPaths' as it is up-to-date.
+Resolve mutations for :app:generateDebugResources (Thread[#83,Execution worker,5,main]) started.
+:app:generateDebugResources (Thread[#83,Execution worker,5,main]) started.
+
+> Task :app:generateDebugResources UP-TO-DATE
+Caching disabled for task ':app:generateDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:generateDebugResources' as it is up-to-date.
+Resolve mutations for :app:mergeDebugResources (Thread[#83,Execution worker,5,main]) started.
+:app:mergeDebugResources (Thread[#83,Execution worker,5,main]) started.
+
+> Task :app:mergeDebugResources UP-TO-DATE
+Caching disabled for task ':app:mergeDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:mergeDebugResources' as it is up-to-date.
+Resolve mutations for :app:packageDebugResources (Thread[#83,Execution worker,5,main]) started.
+:app:packageDebugResources (Thread[#83,Execution worker,5,main]) started.
+
+> Task :app:packageDebugResources UP-TO-DATE
+Caching disabled for task ':app:packageDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:packageDebugResources' as it is up-to-date.
+Resolve mutations for :app:parseDebugLocalResources (Thread[#83,Execution worker,5,main]) started.
+:app:parseDebugLocalResources (Thread[#83,Execution worker,5,main]) started.
+
+> Task :app:parseDebugLocalResources UP-TO-DATE
+Caching disabled for task ':app:parseDebugLocalResources' because:
+  Build cache is disabled
+Skipping task ':app:parseDebugLocalResources' as it is up-to-date.
+Resolve mutations for :app:createDebugCompatibleScreenManifests (Thread[#83,Execution worker,5,main]) started.
+:app:createDebugCompatibleScreenManifests (Thread[#83,Execution worker,5,main]) started.
+
+> Task :app:createDebugCompatibleScreenManifests UP-TO-DATE
+Caching disabled for task ':app:createDebugCompatibleScreenManifests' because:
+  Build cache is disabled
+  Caching has been disabled for the task
+Skipping task ':app:createDebugCompatibleScreenManifests' as it is up-to-date.
+Resolve mutations for :app:extractDeepLinksDebug (Thread[#83,Execution worker,5,main]) started.
+:app:extractDeepLinksDebug (Thread[#86,Execution worker Thread 4,5,main]) started.
+
+> Task :app:extractDeepLinksDebug UP-TO-DATE
+Caching disabled for task ':app:extractDeepLinksDebug' because:
+  Build cache is disabled
+Skipping task ':app:extractDeepLinksDebug' as it is up-to-date.
+Resolve mutations for :app:processDebugMainManifest (Thread[#86,Execution worker Thread 4,5,main]) started.
+:app:processDebugMainManifest (Thread[#86,Execution worker Thread 4,5,main]) started.
+
+> Task :app:processDebugMainManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugMainManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugMainManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifest (Thread[#86,Execution worker Thread 4,5,main]) started.
+:app:processDebugManifest (Thread[#86,Execution worker Thread 4,5,main]) started.
+
+> Task :app:processDebugManifest UP-TO-DATE
+Caching disabled for task ':app:processDebugManifest' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifest' as it is up-to-date.
+Resolve mutations for :app:processDebugManifestForPackage (Thread[#86,Execution worker Thread 4,5,main]) started.
+:app:processDebugManifestForPackage (Thread[#86,Execution worker Thread 4,5,main]) started.
+
+> Task :app:processDebugManifestForPackage UP-TO-DATE
+Custom actions are attached to task ':app:processDebugManifestForPackage'.
+Caching disabled for task ':app:processDebugManifestForPackage' because:
+  Build cache is disabled
+Skipping task ':app:processDebugManifestForPackage' as it is up-to-date.
+Resolve mutations for :app:processDebugResources (Thread[#86,Execution worker Thread 4,5,main]) started.
+:app:processDebugResources (Thread[#86,Execution worker Thread 4,5,main]) started.
+
+> Task :app:processDebugResources UP-TO-DATE
+Registered task dependencies: app:debugCompileClasspath
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-tooling
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-test-manifest
+Skipping misunderstood TO dep string: androidx.compose.ui:ui
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-graphics
+Skipping misunderstood TO dep string: androidx.compose.ui:ui-tooling-preview
+Skipping misunderstood TO dep string: androidx.compose.material3:material3
+Skipping misunderstood TO dep string: com.google.firebase:firebase-auth-ktx
+Skipping misunderstood TO dep string: com.google.firebase:firebase-firestore-ktx
+Skipping misunderstood TO dep string: com.google.firebase:firebase-messaging-ktx
+Skipping misunderstood TO dep string: com.google.firebase:firebase-analytics-ktx
+Starting dependency analysis
+Caching disabled for task ':app:processDebugResources' because:
+  Build cache is disabled
+Skipping task ':app:processDebugResources' as it is up-to-date.
+Resolve mutations for :app:compileDebugKotlin (Thread[#86,Execution worker Thread 4,5,main]) started.
+:app:compileDebugKotlin (Thread[#86,Execution worker Thread 4,5,main]) started.
+
+> Task :app:compileDebugKotlin
+Registered task dependencies: app:kotlinCompilerClasspath
+Starting dependency analysis
+Registered task dependencies: app:kotlinCompilerPluginClasspathDebug
+Starting dependency analysis
+Caching disabled for task ':app:compileDebugKotlin' because:
+  Build cache is disabled
+Task ':app:compileDebugKotlin' is not up-to-date because:
+  Task has failed previously.
+The input changes require a full rebuild for incremental task ':app:compileDebugKotlin'.
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\java', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\java', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\main\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\main\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\main\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\java', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\java', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\java', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\main\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\main\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\java', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\java', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\main\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\main\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\main\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\java', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\java', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\java', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\main\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\main\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\main\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\java', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\java', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\java', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\main\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\main\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\main\kotlin', not found
+file or directory 'C:\Users\prate\Desktop\MAD\app\src\debug\java', not found
+Kotlin source files: C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\data\model\Models.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\data\repository\AuthRepository.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\data\repository\QueueRepository.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\firebase\MyFirebaseMessagingService.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\MainActivity.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\navigation\NavGraph.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\navigation\Screen.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\ui\auth\ForgotPasswordScreen.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\ui\auth\LoginScreen.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\ui\auth\RegisterScreen.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\ui\components\BottomNavBar.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\ui\customer\BusinessDetailScreen.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\ui\customer\CustomerHomeScreen.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\ui\customer\MyQueueScreen.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\ui\history\HistoryScreen.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\ui\onboarding\OnboardingScreen.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\ui\owner\BusinessSetupScreen.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\ui\owner\OwnerDashboardScreen.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\ui\profile\ProfileScreen.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\ui\splash\SplashScreen.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\ui\theme\Color.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\ui\theme\Theme.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\ui\theme\Type.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\utils\TimeUtils.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\viewmodel\AuthViewModel.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\viewmodel\CustomerViewModel.kt, C:\Users\prate\Desktop\MAD\app\src\main\java\com\queueeasy\app\viewmodel\OwnerViewModel.kt
+Java source files: 
+Script source files: 
+Script file extensions: 
+Using Kotlin/JVM incremental compilation
+[KOTLIN] Kotlin compilation 'jdkHome' argument: null
+e: 
+
+> Task :app:compileDebugKotlin FAILED
+
+[Incubating] Problems report is available at: file:///C:/Users/prate/Desktop/MAD/build/reports/problems/problems-report.html
+
+FAILURE: Build failed with an exception.
+
+* What went wrong:
+Execution failed for task ':app:compileDebugKotlin'.
+> A failure occurred while executing org.jetbrains.kotlin.compilerRunner.GradleCompilerRunnerWithWorkers$GradleKotlinCompilerWorkAction
+   > Compilation error. See log for more details
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --debug option to get more log output.
+> Run with --scan to get full insights from a Build Scan (powered by Develocity).
+> Get more help at https://help.gradle.org.
+
+Deprecated Gradle features were used in this build, making it incompatible with Gradle 10.
+
+You can use '--warning-mode all' to show the individual deprecation warnings and determine if they come from your own scripts or plugins.
+
+For more on this, please refer to https://docs.gradle.org/9.3.0/userguide/command_line_interface.html#sec:command_line_warnings in the Gradle documentation.
+
+BUILD FAILED in 18s
+16 actionable tasks: 2 executed, 14 up-to-date
+Watched directory hierarchies: [C:\Users\prate\Desktop\MAD]
